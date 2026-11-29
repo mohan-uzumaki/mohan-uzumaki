@@ -1,16 +1,16 @@
-## Hi there 👋
+# Mohanraj G
 
-<!--
-**mohan-uzumaki/mohan-uzumaki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CEH v13 Certified | Cybersecurity & Programming**
 
-Here are some ideas to get you started:
+I’m a Certified Ethical Hacker (CEH v13) with a strong interest in offensive security and programming. I enjoy learning how cyberattacks work, exploring web application security, analyzing network traffic, and writing Python scripts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[**Explore my portfolio ↗**](https://mohanraj-g.vercel.app/)
+
+<br clear="right">
+
+
+## Certifications & talks
+
+- **Certified Ethical Hacker (CEH v13)** · EC-Council
+- **Python, C++ & Java Programming** · Cybernaut Edu-Tech LLP
+- **Technical presentations** · Quantum computing and AI tools
